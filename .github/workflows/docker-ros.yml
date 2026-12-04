@@ -19,7 +19,7 @@ jobs:
         with:
           platform: amd64
           target: dev,run
-          base-image: rwthika/ros2:jazzy-ros-core
+          base-image: rwthika/ros2:jazzy-ros-core-v26.11b
           rmw-implementation: rmw_zenoh_cpp
           additional-files-dir: analysis
           command: bash -ic "cd /docker-ros/additional-files && jupyter lab --ip='127.0.0.1' --ServerApp.token='' --allow-root & cd /trace && tracecompass"
